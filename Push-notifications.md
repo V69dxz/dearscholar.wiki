@@ -1,4 +1,4 @@
-Some notes to remember how to enabling push notifications using my own server.
+Some notes to remember how to enabling push notifications using your own server.
 
 # Install the Node js server
 * [Install Node.js and code the 'hello world' example](https://medium.com/@adnanrahic/hello-world-app-with-node-js-and-express-c1eb7cfa8a30)
