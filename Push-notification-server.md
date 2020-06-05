@@ -5,3 +5,6 @@ Some notes to remember how to enabling push notifications using your own server.
 2) [Use PM2 to keep the 'hello world' example alive](https://pm2.keymetrics.io/docs/usage/quick-start/)
 `sudo pm2 start /PATH/app.js`
 3) [Access the Node.js server online](https://stackoverflow.com/questions/9831594/apache-and-node-js-on-the-same-server)
+
+# Configure Node Push Notifications
+1) [Install Node Push Notifications](https://github.com/appfeel/node-pushnotifications#resources)
