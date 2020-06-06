@@ -1,4 +1,4 @@
-Some notes to remember how to enabling push notifications using your own server.
+Some notes to help enabling push notifications using your own server.
 
 # Install the Node js server
 1) [Install Node.js and code the 'hello world' example](https://medium.com/@adnanrahic/hello-world-app-with-node-js-and-express-c1eb7cfa8a30)
@@ -8,3 +8,4 @@ Some notes to remember how to enabling push notifications using your own server.
 
 # Configure Node Push Notifications
 1) [Install Node Push Notifications](https://github.com/appfeel/node-pushnotifications#resources)
+2) [Enable CURL operations](https://stackabuse.com/get-http-post-body-in-express-js/)
