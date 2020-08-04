@@ -79,7 +79,7 @@ Install the Android Emulator as described [here](https://github.com/pmkruyen/dea
 
 * When Cordova builds the browser platform you sometimes receive a message about missing modules, for example the ```common``` module. Do not panic. Install these modules (e.g.,  ```npm i cordova-common```). Run ```cordova platform rm android``` and rerun ```cordova platform add android```; ```cordova run android```.
 
-* When you see a white screen after splash screen something went obviously wrong, likely with the plugins. Run ```cordova platform rm android``` and rerun ```cordova platform add android```; ```cordova run android```. When this does not work, open an issue.
+* When you see a white screen after splash screen in the emulator something went obviously wrong, likely with the plugins. Run ```cordova platform rm android``` and rerun ```cordova platform add android```; ```cordova run android```. When this does not work, open an issue.
 
 * When you cannot log in to DearScholar on the emulated device, check the ```inspect tools``` in ```Chrome```. When you receive ```404 errors``` double check that you followed above instructions. There can be an issue with ```cordova-plugin-whitelist```. Run ```cordova platform rm android```; ```cordova plugin add cordova-plugin-whitelist```; ```cordova platform add android```;```cordova run android```. When this does not work, open an issue.
 
