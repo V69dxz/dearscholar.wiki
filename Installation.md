@@ -118,4 +118,4 @@ Until recently, DearScholar was compiled using [Phonegap's online tools](https:/
 Verify that PhoneGap uses ```cli-9.0.0 (5.0.1 / 8.0.0 / 7.0.0)``` to build the Android apk file.
 
 ##### iOS
-See the instructions above (_Test DearScholar on an emulated iOS device _).
+See the instructions above (_Test DearScholar on an emulated iOS device_).
