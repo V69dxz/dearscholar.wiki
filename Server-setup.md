@@ -4,21 +4,24 @@ Dearscholar runs on an ```Apache webserver (version 2.4.29)``` with ```MySQL (5.
 See [Docker](https://www.docker.com/).
 
 #### II) Install ```mattrayner/lamp```
-The nice thing about [Docker-LAMP](https://github.com/mattrayner/docker-lamp) is that is creates a persistent MySQL database folder (in ```/mysql``` ) and file folder (in ```/app```) at first run (i.e., you can start and stop the testing environment as many times as you like without losing data).
+The nice thing about [Docker-LAMP](https://github.com/mattrayner/docker-lamp) is that is creates a persistent MySQL database folder (in ```/mysql```) and file folder (in ```/app```) at first run (i.e., you can start and stop the testing environment as many times as you like without losing data).
 
 ```docker run -i -t -p "80:80" -v ${PWD}/app:/app -v ${PWD}/mysql:/var/lib/mysql mattrayner/lamp:latest-1804```
- 
+
+The ```mysql``` admin password is shown in the terminal.
+
 ##### Notes
-⚠️ Do not install ```mattrayner/lamp``` in the cloned ```DearScholar folder```, because you will get into troubles with the ```app folder``` in the ```DearScholar folder```.
+⚠️  Do not install ```mattrayner/lamp``` in the cloned ```/DearScholar``` folder, because you will get into troubles with the ```/app```  folder in the ```DearScholar folder```.
 
+* The official DearScholar has additional security measures implemented. These measures have yet to be included in this Docker image.
 
+#### III) Check ```phpMyAdmin```
+Open ```localhost/phpmyadmin``` in your browser.
 
-In these installation instructions, I describe the steps for setting up such a local Docker container based on the [Docker-LAMP](https://github.com/mattrayner/docker-lamp) image. The nice thing about this image is that it creates a persistent MySQL database folder (in ```/mysql``` ) and file folder (in ```/app```)  on your harddrive at first run. Hence, you  need to perform the following steps only once 
-After installing [Docker](https://www.docker.com/products/docker-desktop) on your device, open the terminal (command line) and run the Docker container with:
+#### IV) Put ```dearscholar.php``` in the ```/app folder```
+To let DearScholar communicate with the MySQL tables, move the [file](https://github.com/pmkruyen/dearscholar/blob/master/dearscholar.php) ```dearscholar.php``` to the ```/app``` folder created by ```mattrayner/lamp```
 
-   
-When everything went well, a password is generated (being displayed in the terminal). Save this password for later use.
+##### Notes
+* In production, ```dearscholar.php``` likely needs to be put in the ```var/www/html``` folder . Set ```var locationPhP``` in ```/app/www/js/dearscholar.js``` accordingly.
+ 
 
-Open ```localhost/phpmyadmin``` in your browser, you can now access your phpMyAdmin panel with ```admin``` and the generated password. Note that, when you visit ```localhost```, an error message will be displayed, because the (```/app```) folder is empty. 
-
-*Note*. The webserver used for the official deployed version of DearScholar has additional security measures implemented. These measures have yet to be included in this Docker image.
