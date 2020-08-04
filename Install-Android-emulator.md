@@ -43,4 +43,4 @@ Navigate to the folder where the ```Android Command Line Tools``` have been inst
 #### Notes
 * On a Macbook, on first launch of the emulator, the operating system might display an error saying ```Emulator can not be opened because the Developer can not be verified```. To fix this choose Apple menu > System Preferences, click Security & Privacy, then click General. In this window, let Apple know that you trust the emulator.
 
-*. You can run ```./emulator/emulator -avd generic_10  -no-cache``` to start a fresh instance of the emulator.
+* You can run ```./emulator/emulator -avd generic_10  -no-cache``` to start a fresh instance of the emulator.
