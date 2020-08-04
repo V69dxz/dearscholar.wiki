@@ -28,10 +28,10 @@ Mac and Window users can use the [Phonegap desktop app](https://phonegap.com/get
 
 2) Set ```var locationPhP = "http://localhost/dearscholar.php"``` in ```/app/www/js/dearscholar.js```.
 
-3a) Mac and Window users
+3) Mac and Window users
 In the PhoneGap Desktop App, open to the ```/app folder```. When PhoneGap is done with rendering, navigate to the PhoneGap port in your browser shown at the bottom of the PhoneGap screen (likely, ```http://localhost:3000/```). You now see the login page of DearScholar. Enable the ```inspect``` option in your browser to render the app screen in 'normal' properties for mobile devices. Fill out the respondent credentials inserted in Step III of these instructions, click on 'Log in met PIN', and start testing. 
 
-3b) Linux users and everybody else who prefers the command line
+4) Linux users and everybody else who prefers the command line
 Run the following commands in the ```/app folder```: 
 
 ```cordova platform add browser```
@@ -75,14 +75,45 @@ Install the Android Emulator as described [here](https://github.com/pmkruyen/dea
 
 * Verify that the mock ```google-services.json``` file is present in the ```/app folder``` before you run ```cordova platform add android```/
 
-*. When Cordova builds the browser platform you sometimes receive a message about missing modules, for example the ```common``` module. Do not panic. Install these modules (e.g.,  ```npm i cordova-common```). Run ```cordova platform rm android``` and rerun ```cordova platform add android```; ;```cordova run android```.
+* When Cordova builds the browser platform you sometimes receive a message about missing modules, for example the ```common``` module. Do not panic. Install these modules (e.g.,  ```npm i cordova-common```). Run ```cordova platform rm android``` and rerun ```cordova platform add android```; ```cordova run android```.
 
-* When you see a white screen after splash screen something went obviously wrong, likely with the plugins. Run ```cordova platform rm android``` and rerun ```cordova platform add android```; ;```cordova run android```. When this does not work, open an issue.
+* When you see a white screen after splash screen something went obviously wrong, likely with the plugins. Run ```cordova platform rm android``` and rerun ```cordova platform add android```; ```cordova run android```. When this does not work, open an issue.
 
 * When you cannot log in to DearScholar on the emulated device, check the ```inspect tools``` in ```Chrome```. When you receive ```404 errors``` double check that you followed above instructions. There can be an issue with ```cordova-plugin-whitelist```. Run ```cordova platform rm android```; ```cordova plugin add cordova-plugin-whitelist```; ```cordova platform add android```;```cordova run android```. When this does not work, open an issue.
 
+#### VII) Test DearScholar on an emulated iOS device 
+Currently, I use ```Xcode``` to test DearScholar.
 
+1) Pay fees to get an Apple Developer Account;
 
+2) Master Apple's guides and obtain the required certificates and keys;
 
-test the app in an emulated Android and iOS environment (Step 8-9); and build, and test the app on a real device (Step 10). Obviously, Step 11 would be to submit a clone of DearScholar to the App Store and Google Play Store which is beyont this manual. However, I share some experiences with the App Store to consider when submitting a research app to the App Store in Step 11 in these installation instructions.
+3) Run the following commands in the ```/app folder```:
 
+```cordova platform add ios@5.1.1```
+
+```open ./platforms/ios/DearScholar.xcworkspace/```
+
+[] It is my ambition to elaborate these instructions and to integrate this step with [BrowserStack](https://www.browserstack.com/) for faster testing (currently used for manual testing.
+
+#### Notes
+* For iOS, while the current version is ```ios@6.1.0```, DearScholar is built using ```ios@5.1.1``` because of issues with several plugins with newer versions of Cordova. Further details will follow, meanwhile if you have questions contact the main author.
+
+#### VIII) Test DearScholar on a real device
+Until recently, DearScholar was compiled using [Phonegap's online tools](https://build.phonegap.com/). However, this procedure is rather time consuming. Hence, I am looking for an alternative means. Also, for iOS the Phonegap tools cannot longer be used because of changes in the required SDK version (>= 13), making finding alternative ways to build DearScholar even more important. When I have mastered these alternative means, I will update these installation instructions. Till then, I proceed as follows.
+
+##### Android
+1) Pay fees to get an Android Developer Account;
+
+2) Master Google's guides and obtain the required certificates and keys;
+
+3) Zip the ```App folder``` and upload this folder to [Phonegap's online tools](https://build.phonegap.com/). 
+
+4) When the build succeed using these certificates and keys, download the generated apk file to your laptop and upload it to [Diawi](https://www.diawi.com/). 
+
+5) With your Android device, scan the generated QR code to download and install DearScholar. 
+
+Verify that PhoneGap uses ```cli-9.0.0 (5.0.1 / 8.0.0 / 7.0.0)``` to build the Android apk file.
+
+##### iOS
+See the instructions above (_Test DearScholar on an emulated iOS device _).
