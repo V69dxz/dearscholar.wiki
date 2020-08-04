@@ -1,3 +1,3 @@
-* [General](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
-    * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
-    * [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
+* [Installation](https://github.com/pmkruyen/dearscholar/wiki/Installation)
+    * [Install Server](https://github.com/pmkruyen/dearscholar/wiki/Install-Server)
+    * [Install Android emulator](https://github.com/pmkruyen/dearscholar/wiki/Install-Android-emulator)
