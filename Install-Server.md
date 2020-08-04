@@ -16,7 +16,7 @@ The ```mysql``` admin password is shown in the terminal.
 * The official DearScholar has additional security measures implemented. These measures have yet to be included in this Docker image.
 
 #### III) Check ```phpMyAdmin```
-Open ```localhost/phpmyadmin``` in your browser.
+Open ```localhost/phpmyadmin``` in your browser to verify if the Docker image runs as expected.
 
 #### IV) Put ```dearscholar.php``` in the ```/app folder```
 To let DearScholar communicate with the MySQL tables, move the [file](https://github.com/pmkruyen/dearscholar/blob/master/dearscholar.php) ```dearscholar.php``` to the ```/app``` folder created by ```mattrayner/lamp```
