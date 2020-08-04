@@ -29,9 +29,11 @@ Mac and Window users can use the [Phonegap desktop app](https://phonegap.com/get
 2) Set ```var locationPhP = "http://localhost/dearscholar.php"``` in ```/app/www/js/dearscholar.js```.
 
 3) Mac and Window users
+
 In the PhoneGap Desktop App, open to the ```/app folder```. When PhoneGap is done with rendering, navigate to the PhoneGap port in your browser shown at the bottom of the PhoneGap screen (likely, ```http://localhost:3000/```). You now see the login page of DearScholar. Enable the ```inspect``` option in your browser to render the app screen in 'normal' properties for mobile devices. Fill out the respondent credentials inserted in Step III of these instructions, click on 'Log in met PIN', and start testing. 
 
 4) Linux users and everybody else who prefers the command line
+
 Run the following commands in the ```/app folder```: 
 
 ```cordova platform add browser```
