@@ -56,17 +56,19 @@ A browser window pops up serving DearScholar at ```http://localhost:8000/index.h
 
 3) 💀 In ```/app/www/index.html```, add ```http://* https://*``` to ```Content-Security-Policy```. This adjustment lets DearScholar communicate with all external servers which is a security threat in production.
 
-4) 💀 Replace ```config.xlm``` by ```config-android.xlm``` which can be found in the root folder of the project. This file lets DearScholar communicate with all external servers which is a security threat in production.
+4) 💀 Replace ```config.xlm``` in the ```/app folder``` by ```config-android-emulator``` which can be found in ```\installation folder```. This file lets DearScholar communicate with all external servers which is a security threat in production.
 
-5) Start the server by running the following command in the folder that contains the Docker server (Step II).
+5) Put the mock ```google-services.json``` file in the ```/app folder```.
+
+6) Start the server by running the following command in the folder that contains the Docker server (Step II).
 
 ```docker run -i -t -p "80:80" -v ${PWD}/app:/app -v ${PWD}/mysql:/var/lib/mysql mattrayner/lamp:latest-1804```
 
-6) Start the emulator by running the following command in the folder that contains the emulator:
+7) Start the emulator by running the following command in the folder that contains the emulator:
 
 ```emulator -avd EMULATED_DEVICE_NAME  -no-cache``` (e.g., ```emulator -avd generic_10  -no-cache```)
 
-7) Run the following commands in the ```/app folder```: 
+8) Run the following commands in the ```/app folder```: 
 
 ```cordova platform add android```
 
@@ -78,8 +80,6 @@ A browser window pops up serving DearScholar at ```http://localhost:8000/index.h
 
 #### Notes
 * 💀 For production, adjustments 2); 3); and 4) should be reversed. 
-
-* Verify that the mock ```google-services.json``` file is present in the ```/app folder``` before you run ```cordova platform add android```/
 
 * When Cordova builds the browser platform you sometimes receive a message about missing modules, for example the ```common``` module. Do not panic. Install these modules (e.g.,  ```npm i cordova-common```). Run ```cordova platform rm android``` and rerun ```cordova platform add android```; ```cordova run android```.
 
