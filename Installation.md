@@ -10,7 +10,7 @@ As described [here](https://github.com/pmkruyen/dearscholar/wiki/Install-Server)
 #### III) Install the sample survey
 *TBA*
 
-[] It is my ambition to automate Step I-III. 
+children_crossing: It is my ambition to automate Step I-III. 
 
 #### IV) Install ```Cordova command line tools``` and the ```PhoneGap Desktop App```
 Mac and Window users can use the [Phonegap desktop app](https://phonegap.com/getstarted/) for testing DearScholar in a browser. Linux users and everybody else who prefers the command line (*and* wants to pass all steps in this instructions) should install ```cordova```. Check you have installed version ```9.0.0```. 
@@ -50,11 +50,11 @@ A browser window pops up serving DearScholar at ```http://localhost:8000/index.h
 #### VI) Test DearScholar on an emulated Android device 
 Install the Android Emulator as described [here](https://github.com/pmkruyen/dearscholar/wiki/Install-Android-emulator).
 
-1) 💀 Set ```var locationPhP = "http://10.0.2.2/dearscholar.php"``` in ```/app/www/js/dearscholar.js```.
+1) Set ```var locationPhP = "http://10.0.2.2/dearscholar.php"``` in ```/app/www/js/dearscholar.js```.
 
-2) 💀 In ```/app/www/index.html```, add ```http://* https://*``` to ```Content-Security-Policy```. 
+2) 💀 In ```/app/www/index.html```, add ```http://* https://*``` to ```Content-Security-Policy```. This adjustment lets DearScholar communicate with all external servers which is a security threat in production.
 
-3) 💀 Replace ```config.xlm``` by ```config-android.xlm``` which can be found in the root folder of the project. This file lets DearScholar communicate with all external servers.
+3) 💀 Replace ```config.xlm``` by ```config-android.xlm``` which can be found in the root folder of the project. This file lets DearScholar communicate with all external servers which is a security threat in production.
 
 4) Start the server by running the following command in the folder that contains the Docker server (Step II).
 
@@ -70,10 +70,12 @@ Install the Android Emulator as described [here](https://github.com/pmkruyen/dea
 
 ```cordova run android```
 
-[] It is my ambition to integrate this step with [BrowserStack](https://www.browserstack.com/) for faster testing (currently used for manual testing.
+:children_crossing: The current emulator acts slower than a real device and, also, has a bug with the keyboard appearance. Will fix this.
+
+:children_crossing: It is my ambition to integrate this step with [BrowserStack](https://www.browserstack.com/) for faster testing (currently used for manual testing.
 
 #### Notes
-* 💀 For production, adjustments 1), 2) and 3) should be undone. 
+* 💀 For production, adjustments 1); 2); and 3) should be undone. 
 
 * Verify that the mock ```google-services.json``` file is present in the ```/app folder``` before you run ```cordova platform add android```/
 
@@ -96,7 +98,7 @@ Currently, I use ```Xcode``` to test DearScholar.
 
 ```open ./platforms/ios/DearScholar.xcworkspace/```
 
-[] It is my ambition to elaborate these instructions and to integrate this step with [BrowserStack](https://www.browserstack.com/) for faster testing (currently used for manual testing.
+:children_crossing: It is my ambition to elaborate these instructions and to integrate this step with [BrowserStack](https://www.browserstack.com/) for faster testing (currently used for manual testing.
 
 #### Notes
 * For iOS, while the current version is ```ios@6.1.0```, DearScholar is built using ```ios@5.1.1``` because of issues with several plugins with newer versions of Cordova. Further details will follow, meanwhile if you have questions contact the main author.
