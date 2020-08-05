@@ -1,8 +1,8 @@
 ## Installation folder
 This folder contains files needed for setting up the local test environment as specified in the [installation instructions](https://github.com/pmkruyen/dearscholar/wiki/Installation).
 
-## app folder and Android26 folder
-Researchers and (potential) contributors who want to know what happens under DearScholar's hood, can also browse the ```\app folder`` (: Android >= 9.0 and iOS) and ```\Android26 folder`` (: Android 8.0 and 8.5). These versions slightly deviate because of platform specific settings. Help in integrating these versions is welcome. 
+## App folder and Android26 folder
+Researchers and (potential) contributors who want to know what happens under DearScholar's hood, can also browse the ```\app folder``` (: Android >= 9.0 and iOS) and ```\Android26 folder``` (: Android 8.0 and 8.5). These versions slightly deviate because of platform specific settings. Help in integrating these versions is welcome. 
 
 ### config.xml
 This file is used by ```Cordova``` to compile the app correctly, and contains:
