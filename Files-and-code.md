@@ -46,7 +46,7 @@ A low-quality icon of the app for internal use only.
 ### What about the push-notification files?
 Because of security issues, these files and configurations are excluded from this public repository. Contact the main author if you want to contribute to enhance the push notification capabilities of DearScholar.
 
-## Structure of dearscholar.js, the heart of the app
+## Structure of ```/app/www/js/dearscholar.js```, the heart of the DearScholar
 1) **Framework7 functions**
 * General app settings;
 * Configurations for each app page (in particular router functions and event listeners that activate the functions described below). 
