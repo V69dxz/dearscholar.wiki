@@ -40,6 +40,8 @@ Thanks to [@mrk-han](https://gist.github.com/mrk-han/66ac1a724456cadf1c93f4218c6
 #### V) Initiate the Android emulator
 Navigate to the folder where the ```Android Command Line Tools``` have been installed (e.g., ```/usr/local/Caskroom/android-sdk/4333796/``` ) and run ```./emulator/emulator -avd generic_10```, and... the emulator should appear.
 
+:children_crossing: The emulator acts slower than a real device and, also, has a bug with the keyboard appearance. Will fix this.
+
 #### Notes
 * On a Macbook, on first launch of the emulator, the operating system might display an error saying ```Emulator can not be opened because the Developer can not be verified```. To fix this choose Apple menu > System Preferences, click Security & Privacy, then click General. In this window, let Apple know that you trust the emulator.
 
