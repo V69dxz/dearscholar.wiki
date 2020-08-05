@@ -10,7 +10,7 @@ As described [here](https://github.com/pmkruyen/dearscholar/wiki/Install-Server)
 #### III) Install the sample survey
 *TBA*
 
-children_crossing: It is my ambition to automate Step I-III. 
+:children_crossing: It is my ambition to automate Step I-III. 
 
 #### IV) Install ```Cordova command line tools``` and the ```PhoneGap Desktop App```
 Mac and Window users can use the [Phonegap desktop app](https://phonegap.com/getstarted/) for testing DearScholar in a browser. Linux users and everybody else who prefers the command line (*and* wants to pass all steps in this instructions) should install ```cordova```. Check you have installed version ```9.0.0```. 
