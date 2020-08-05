@@ -8,7 +8,7 @@ Researchers and contributors who want to test, contribute, or want to build thei
 As described [here](https://github.com/pmkruyen/dearscholar/wiki/Install-Server).
 
 #### III) Install the database, including a sample survey
-*TBA*
+As described [here](https://github.com/pmkruyen/dearscholar/wiki/Install-Database)
 
 :children_crossing: It is my ambition to automate Step II-III. 
 
