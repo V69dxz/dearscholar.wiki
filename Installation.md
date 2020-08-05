@@ -1,5 +1,7 @@
 Researchers and contributors who want to test, contribute, or want to build their own version of DearScholar are advised to proceed as follows.
 
+Many thanks to [Bruno Kinoshita](https://github.com/kinow) for testing these instructions and providing valuable feedback.
+
 #### I) Clone the repository
 
 ```git clone https://github.com/pmkruyen/dearscholar.git```
