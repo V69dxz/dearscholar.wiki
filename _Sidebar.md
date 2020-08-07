@@ -4,5 +4,6 @@
     * [Install Database](https://github.com/pmkruyen/dearscholar/wiki/Install-Database)
     * [Install Android emulator](https://github.com/pmkruyen/dearscholar/wiki/Install-Android-emulator)
 * [Settings and options](https://github.com/pmkruyen/dearscholar/wiki/Settings-and-options)
+* [Testing](https://github.com/pmkruyen/dearscholar/wiki/testing)
 * [Files and code](https://github.com/pmkruyen/dearscholar/wiki/Files-and-code)
    
