@@ -1,6 +1,9 @@
 ## Options and settings
 In ```MySQL```, a series of tables need to be set up as specified in the [installation instructions](https://github.com/pmkruyen/dearscholar/wiki/Installation). The tables include variables (in the columns) and specific settings or respondents' data (in the rows). Below, these tables with all options, if applicable, are described.
 
+*Notes*
+* Some automatic testing capabilities have been written as specified in [testing](https://github.com/pmkruyen/dearscholar/wiki/testing) to check and inspect if the correct settings have been specified.
+
 ### 1) authentication table
 A table with the following columns, settings are stored for a single respondent on each row:
 
