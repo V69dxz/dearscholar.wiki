@@ -11,6 +11,7 @@ Super cool. Read the following pages in this Wiki. Help with issues marked with 
     * [Install Server](https://github.com/pmkruyen/dearscholar/wiki/Install-Server)
     * [Install Android emulator](https://github.com/pmkruyen/dearscholar/wiki/Install-Android-emulator)
 * [Settings and options](https://github.com/pmkruyen/dearscholar/wiki/Settings-and-options)
+* [Testing](https://github.com/pmkruyen/dearscholar/wiki/testing)
 * [Files and code](https://github.com/pmkruyen/dearscholar/wiki/Files-and-code)
 
 ## Your own version of DearScholar?
