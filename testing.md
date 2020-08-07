@@ -1,4 +1,4 @@
-At the moment DearScholar offers researchers some limited, facilitated testing capabilities.
+At the moment DearScholar offers researchers some limited, automatic testing capabilities.
 
 #### I) For the survey set up
 To check whether the survey is correct set up in ```MySQL```, in line with the available _Settings and options_, researchers can run the ```testing.php``` in a local test environment.
