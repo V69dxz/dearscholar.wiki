@@ -13,13 +13,11 @@ See [Docker](https://www.docker.com/).
 #### II) Install ```mattrayner/lamp```
 The nice thing about [Docker-LAMP](https://github.com/mattrayner/docker-lamp) is that is creates a persistent MySQL database folder (in ```/mysql```) and file folder (in ```/app```) at first run (i.e., you can start and stop the testing environment as many times as you like without losing data).
 
-```docker run -i -t -p "80:80" -v ${PWD}/app:/app -v ${PWD}/mysql:/var/lib/mysql mattrayner/lamp:latest-1804```
+```docker run -i -t -p "80:80" -p "3306:3306" -v ${PWD}/app:/app -v ${PWD}/mysql:/var/lib/mysql mattrayner/lamp:latest-1804```
 
 The ```mysql``` admin password is shown in the terminal.
 
 ##### Notes
-⚠️  Do not install ```mattrayner/lamp``` in the cloned ```/DearScholar``` folder, because you will get into troubles with the ```/app```  folder in the ```DearScholar folder```.
-
 * The official DearScholar has additional security measures implemented. These measures have yet to be included in this Docker image.
 
 #### III) Check ```phpMyAdmin```
