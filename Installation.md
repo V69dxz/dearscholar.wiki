@@ -6,7 +6,8 @@ Many thanks to [Bruno Kinoshita](https://github.com/kinow) for testing these ins
 
 ```git clone https://github.com/pmkruyen/dearscholar.git```
 
-#### II) Install the server (backend) and database, including a sample survey by running the following command in the project folder
+#### II) Install the server (backend) and database, including a sample survey 
+Runn the following command in the project folder:
 
 `docker run -ti --rm --name dearscholar -p "80:80" -p "3306:3306" dearscholar:dev`
 
