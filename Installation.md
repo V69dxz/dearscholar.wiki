@@ -6,13 +6,13 @@ Many thanks to [Bruno Kinoshita](https://github.com/kinow) for testing these ins
 
 ```git clone https://github.com/pmkruyen/dearscholar.git```
 
-#### II) Install the server (backend) and database, including a sample survey
+#### II) Install the server (backend) and database, including a sample survey by running the following command in the project folder
 
 `docker run -ti --rm --name dearscholar -p "80:80" -p "3306:3306" dearscholar:dev`
 
 For more information about (manual installation of) the Docker image, server and database, read:
-* [Install server](https://github.com/pmkruyen/dearscholar/wiki/Install-Server).
-* [Install database](https://github.com/pmkruyen/dearscholar/wiki/Install-Database)
+* [Install server](https://github.com/pmkruyen/dearscholar/wiki/Install-Server)
+* [Install database, including sample study](https://github.com/pmkruyen/dearscholar/wiki/Install-Database)
 
 #### III) Install ```Cordova command line tools``` and the ```PhoneGap Desktop App```
 Mac and Window users can use the [Phonegap desktop app](https://phonegap.com/getstarted/) for testing DearScholar in a browser. Linux users and everybody else who prefers the command line (*and* wants to pass all steps in this instructions) should install ```cordova```. Check you have installed version ```9.0.0```. 
@@ -20,13 +20,13 @@ Mac and Window users can use the [Phonegap desktop app](https://phonegap.com/get
 ```sudo npm install -g cordova```
 
 ##### Notes
-* Chrome is the preferred browser for testing DearScholar. Testing shows that Firefox has some difficulties with loading DearScholar. Also, sometimes it seems that one has to disable the uBlock origin extension to fire the app. Please look at the browser console for possible issues. When other loading issues pop up, open an issue here at GitHub.
+* Chrome is the preferred browser for testing DearScholar. Testing shows that Firefox has some difficulties with loading DearScholar. Also, sometimes it seems that one has to disable the uBlock origin extension to fire the app. Please look at the browser console for possible issues. When loading issues pop up, open an issue here at GitHub.
 
 * With Cordova version ```9.0.0``` comes Android version ```8.0.0``` and iOS version ```5.0.1```. These versions are the latest versions available in [Phonegap's online tools](https://build.phonegap.com/) which have been used to compile DearScholar for production so far. However,  Cordova is currently serving version ```10.0.0```. While I succeed in building the iOS version locally, I have not for the Android version. When I have achieved this, I will move to the latest Cordova release for DearScholar.
 
 #### IV) Test DearScholar in a browser 
 
-1) Start the server by running the following command in the folder that contains the Docker server (Step II).
+1) Start the server by running the following command in the project folder (Step II).
 
 ```docker run -ti --rm --name dearscholar -p "80:80" -p "3306:3306" dearscholar:dev```
 
@@ -34,7 +34,7 @@ Mac and Window users can use the [Phonegap desktop app](https://phonegap.com/get
 
 3) Mac and Window users
 
-In the PhoneGap Desktop App, open to the ```/app folder```. When PhoneGap is done with rendering, navigate to the PhoneGap port in your browser shown at the bottom of the PhoneGap screen (likely, ```http://localhost:3000/```). You now see the login page of DearScholar. Enable the ```inspect``` option in your browser to render the app screen in 'normal' properties for mobile devices. Fill out the respondent credentials inserted in Step II of these instructions (ie., username and password: test1, test2, test3, test4, test5).
+In the PhoneGap Desktop App, open to the ```/app folder```. When PhoneGap is done with rendering, navigate to the PhoneGap port in your browser shown at the bottom of the PhoneGap screen (likely, ```http://localhost:3000/```). You now see the login page of DearScholar. Enable the ```inspect``` option in your browser to render the app screen in 'normal' properties for mobile devices. Fill out the respondent credentials inserted in Step II of these instructions (ie., username and password: test1, test2, test3, test4, or test5).
 
 4) Linux users and everybody else who prefers the command line
 
@@ -62,7 +62,7 @@ A browser window pops up serving DearScholar at ```http://localhost:8000/index.h
 
 5) Put the mock ```google-services.json``` file in the ```/app folder```.
 
-6) Start the server by running the following command in the folder that contains the Docker server (Step II).
+6) Start the server by running the following command in the project folder (Step II).
 
 ```docker run -ti --rm --name dearscholar -p "80:80" -p "3306:3306" dearscholar:dev```
 
