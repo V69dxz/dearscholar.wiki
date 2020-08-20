@@ -1,4 +1,10 @@
-# Under construction 
+### Automatic installation
+Run the following command in the project folder (assuming you have ```Docker``` installed on your machine): 
+
+`docker run -ti --rm --name dearscholar -p "80:80" -p "3306:3306" dearscholar:dev`
+
+### Manual installation
+
 ### Step 2: MySQL setup - part 1
 After setting up the Apache webserver at least two databases need to be set up in MySQL: one database called ```respondents``` for managing the respondents and registering the device IDs (tokens) in order to send push notifications (i.e., the authentication and registration table) *and* a separate database for each project (with all the other tables) to make it possible to run multiple research projects simultaneously using a single production environment. The tables include variables (in the columns) and specific settings or respondents' data (in the rows). The MySQL database initialisation code for the database, all tables, and the suggested user rights can be found in the [mysql](https://github.com/pmkruyen/dearscholar/blob/master/mysql) file. Details about these tables with all options are provided in the **Settings and options** section on this page.
 
