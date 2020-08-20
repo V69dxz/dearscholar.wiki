@@ -17,7 +17,7 @@ You are now in the (virtual) terminal of the Apache webserver. In this terminal,
 Refresh phpMyAdmin in your browser to check if the two databases and the (empty) tables are created. Exit MySQL by running ```exit;``` in the terminal. 
 
 ### II) MySQL setup - part 2
-Next, populate both databases for a sample study. To do so, we first insert usernames, hashed passwords, and the project settings for five mock respondents in the authentication table (in the ```respondents``` database).
+Next, populate both databases for a sample study. To do so, we first insert usernames, hashed passwords, and the project settings for five mock respondents (ie., test1, test2, test3, test4, and test5) in the authentication table (in the ```respondents``` database).
 
 Open the file [samplestudy-part1.php](https://github.com/pmkruyen/dearscholar/blob/master/Installation/samplestudy-part1.php) in a text editor and insert the ```$MyPassword``` variable using the MySQL admin password that was generated at first run of the Docker container.
 
