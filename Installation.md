@@ -1,38 +1,40 @@
 Researchers and contributors who want to test, contribute, or want to build their own version of DearScholar are advised to proceed as follows.
 
-Many thanks to [Bruno Kinoshita](https://github.com/kinow) for testing these instructions and providing valuable feedback.
+Many thanks to [Bruno Kinoshita](https://github.com/kinow) for testing these instructions, providing valuable feedback, and for compiling the Docker image that automates Step II.
 
 #### I) Clone the repository
 
 ```git clone https://github.com/pmkruyen/dearscholar.git```
 
-#### II) Install the server (backend)
-As described [here](https://github.com/pmkruyen/dearscholar/wiki/Install-Server).
+#### II) Install the server (backend) and database, including a sample survey
 
-#### III) Install the database, including a sample survey
-As described [here](https://github.com/pmkruyen/dearscholar/wiki/Install-Database)
+`docker run -ti --rm --name dearscholar -p "80:80" -p "3306:3306" dearscholar:dev`
 
-:children_crossing: It is my ambition to automate Step II-III. 
+For more information about (manual installation of) the Docker image, server and database, read:
+* [Install server](https://github.com/pmkruyen/dearscholar/wiki/Install-Server).
+* [Install database](https://github.com/pmkruyen/dearscholar/wiki/Install-Database)
 
-#### IV) Install ```Cordova command line tools``` and the ```PhoneGap Desktop App```
+#### III) Install ```Cordova command line tools``` and the ```PhoneGap Desktop App```
 Mac and Window users can use the [Phonegap desktop app](https://phonegap.com/getstarted/) for testing DearScholar in a browser. Linux users and everybody else who prefers the command line (*and* wants to pass all steps in this instructions) should install ```cordova```. Check you have installed version ```9.0.0```. 
 
 ```sudo npm install -g cordova```
 
 ##### Notes
+* Chrome is the preferred browser for testing DearScholar. Testing shows that Firefox has some difficulties with loading DearScholar. Also, sometimes it seems that one has to disable the uBlock origin extension to fire the app. Please look at the browser console for possible issues. When other loading issues pop up, open an issue here at GitHub.
+
 * With Cordova version ```9.0.0``` comes Android version ```8.0.0``` and iOS version ```5.0.1```. These versions are the latest versions available in [Phonegap's online tools](https://build.phonegap.com/) which have been used to compile DearScholar for production so far. However,  Cordova is currently serving version ```10.0.0```. While I succeed in building the iOS version locally, I have not for the Android version. When I have achieved this, I will move to the latest Cordova release for DearScholar.
 
-#### V) Test DearScholar in a browser 
+#### IV) Test DearScholar in a browser 
 
 1) Start the server by running the following command in the folder that contains the Docker server (Step II).
 
-```docker run -i -t -p "80:80" -v ${PWD}/app:/app -v ${PWD}/mysql:/var/lib/mysql mattrayner/lamp:latest-1804```
+```docker run -ti --rm --name dearscholar -p "80:80" -p "3306:3306" dearscholar:dev```
 
 2) Set ```var locationPhP = "http://localhost/dearscholar.php"``` in ```/app/www/js/dearscholar.js```.
 
 3) Mac and Window users
 
-In the PhoneGap Desktop App, open to the ```/app folder```. When PhoneGap is done with rendering, navigate to the PhoneGap port in your browser shown at the bottom of the PhoneGap screen (likely, ```http://localhost:3000/```). You now see the login page of DearScholar. Enable the ```inspect``` option in your browser to render the app screen in 'normal' properties for mobile devices. Fill out the respondent credentials inserted in Step III of these instructions, click on 'Log in met PIN', and start testing. 
+In the PhoneGap Desktop App, open to the ```/app folder```. When PhoneGap is done with rendering, navigate to the PhoneGap port in your browser shown at the bottom of the PhoneGap screen (likely, ```http://localhost:3000/```). You now see the login page of DearScholar. Enable the ```inspect``` option in your browser to render the app screen in 'normal' properties for mobile devices. Fill out the respondent credentials inserted in Step II of these instructions (ie., username and password: test1, test2, test3, test4, test5).
 
 4) Linux users and everybody else who prefers the command line
 
@@ -45,13 +47,11 @@ Run the following commands in the ```/app folder```:
 A browser window pops up serving DearScholar at ```http://localhost:8000/index.html```. That looks nice, but DearScholar does not work. Change the address to ```http://localhost:8000/``` and you are good to go.
 
 ##### Notes
-* ⚠️ When you run the Docker server in a different folder than the folder in which the server was initially set up in Step I, chances are that some of the tables in ```mysql``` get corrupted and you cannot longer log into DearScholar. So far, in this case, I reinitialized the database and tables as explained in Step II. Other smarter fixes may exist. Open an issue when you experience this issue.
-
 * When Cordova builds the browser platform you sometimes receive a message about missing modules. Do not panic. Install these modules. Delete the ```platform folder``` which was generated by Cordova in the ```/app folder``` by ```cordova platform rm browser``` and rerun ```cordova platform add browser``` and ```cordova emulate```.
 
 * ⚠️ In your browser, the login screen should show the login button with the label 'Log in met PIN'. When you see a button with the label 'Error: Restart DearScholar', the ```cordova-plugin-fingerprint-aio``` has not loaded correctly. In this situation, the debugging console also displays the error "Fingerprint is not defined". When you see this error, you cannot log in to DearScholar. To solve this issue, when using Phonegap desktop app, wait a few minutes and 'Force Reload' the browser window. When using the command line or to speed things up you, delete  the ```platform folder``` which was generated by Cordova in the ```/app folder``` by ```cordova platform rm browser``` and rerun ```cordova platform add browser``` and ```cordova emulate```.
 
-#### VI) Test DearScholar on an emulated Android device 
+#### V) Test DearScholar on an emulated Android device 
 1) Install the Android Emulator as described [here](https://github.com/pmkruyen/dearscholar/wiki/Install-Android-emulator).
 
 2) Set ```var locationPhP = "http://10.0.2.2/dearscholar.php"``` in ```/app/www/js/dearscholar.js```.
@@ -64,7 +64,7 @@ A browser window pops up serving DearScholar at ```http://localhost:8000/index.h
 
 6) Start the server by running the following command in the folder that contains the Docker server (Step II).
 
-```docker run -i -t -p "80:80" -v ${PWD}/app:/app -v ${PWD}/mysql:/var/lib/mysql mattrayner/lamp:latest-1804```
+```docker run -ti --rm --name dearscholar -p "80:80" -p "3306:3306" dearscholar:dev```
 
 7) Start the emulator by running the following command in the folder that contains the emulator:
 
@@ -89,7 +89,7 @@ A browser window pops up serving DearScholar at ```http://localhost:8000/index.h
 
 * When you cannot log in to DearScholar on the emulated device, check the ```inspect tools``` in ```Chrome```. When you receive ```404 errors``` double check that you followed above instructions. There can be an issue with ```cordova-plugin-whitelist```. Run ```cordova platform rm android```; ```cordova plugin add cordova-plugin-whitelist```; ```cordova platform add android```;```cordova run android```. When this does not work, open an issue.
 
-#### VII) Test DearScholar on an emulated iOS device 
+#### VI) Test DearScholar on an emulated iOS device 
 Currently, I use ```Xcode``` to test DearScholar.
 
 1) Pay fees to get an Apple Developer Account;
@@ -107,7 +107,7 @@ Currently, I use ```Xcode``` to test DearScholar.
 #### Notes
 * For iOS, while the current version is ```ios@6.1.0```, DearScholar is built using ```ios@5.1.1``` because of issues with several plugins with newer versions of Cordova. Further details will follow, meanwhile if you have questions contact the main author.
 
-#### VIII) Test DearScholar on a real device
+#### VII) Test DearScholar on a real device
 Until recently, DearScholar was compiled using [Phonegap's online tools](https://build.phonegap.com/). However, this procedure is rather time consuming. Hence, I am looking for an alternative means. Also, for iOS the Phonegap tools cannot longer be used because of changes in the required SDK version (>= 13), making finding alternative ways to build DearScholar even more important. When I have mastered these alternative means, I will update these installation instructions. Till then, proceed as follows.
 
 ##### Android
