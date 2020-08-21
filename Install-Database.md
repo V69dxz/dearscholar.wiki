@@ -1,5 +1,7 @@
 ### Automatic installation
-Run the following command in the project folder (assuming you have ```Docker``` installed on your machine): 
+Run the following commands in the project folder (assuming you have ```Docker``` installed on your machine): 
+
+`docker build -t dearscholar:dev -f Dockerfile .`
 
 `docker run -ti --rm --name dearscholar -p "80:80" -p "3306:3306" dearscholar:dev`
 
