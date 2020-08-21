@@ -9,6 +9,7 @@ Super cool. Read the following pages in this Wiki. Help with issues marked with 
 
 * [Installation](https://github.com/pmkruyen/dearscholar/wiki/Installation)
     * [Install Server](https://github.com/pmkruyen/dearscholar/wiki/Install-Server)
+    * [Install Database](https://github.com/pmkruyen/dearscholar/wiki/Install-Database)
     * [Install Android emulator](https://github.com/pmkruyen/dearscholar/wiki/Install-Android-emulator)
 * [Settings and options](https://github.com/pmkruyen/dearscholar/wiki/Settings-and-options)
 * [Testing](https://github.com/pmkruyen/dearscholar/wiki/testing)
