@@ -2,7 +2,7 @@
 This Wiki section provides detailed information for academic researchers who consider using DearScholar to collect data *and* potential contributors who want to help to improve DearScholar. The [Readme file](https://github.com/pmkruyen/dearscholar/blob/master/readme.md) provides general information.
 
 ## Framework
-DearScholar has been built using [Apache Cordova](https://cordova.apache.org/), and [Framework7 (v5.4.1)](https://framework7.io) by Vladimir Kharlampidi and his team. Next to several general Cordova plugins, DearScholar uses [fingerprint-aio](https://github.com/NiklasMerz/cordova-plugin-fingerprint-aio) to enable Touch ID and Face Recognition and [sqlite-evcore-extbuild-free](https://www.npmjs.com/package/cordova-sqlite-evcore-extbuild-free) to use sqlite tables.
+DearScholar has been built using [Apache Cordova](https://cordova.apache.org/) and [Framework7 (v5.4.1)](https://framework7.io) by Vladimir Kharlampidi and his team. Next to several general Cordova plugins, DearScholar uses [fingerprint-aio](https://github.com/NiklasMerz/cordova-plugin-fingerprint-aio) to enable Touch ID and Face Recognition and [sqlite-evcore-extbuild-free](https://www.npmjs.com/package/cordova-sqlite-evcore-extbuild-free) to use sqlite tables.
 
 ## Interested in contributing to DearScholar?
 Super cool. Read the following pages in this Wiki. Help with issues marked with 🚸 is especially welcome.
