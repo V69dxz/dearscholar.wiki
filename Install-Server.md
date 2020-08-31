@@ -28,6 +28,8 @@ Open ```localhost/phpmyadmin``` in your browser to verify if the Docker image ru
 #### IV) Put ```dearscholar.php``` in the ```/app folder```
 To let DearScholar communicate with the MySQL tables, move the [file](https://github.com/pmkruyen/dearscholar/blob/master/dearscholar.php) ```dearscholar.php``` to the ```/app``` folder created by ```mattrayner/lamp```
 
+⚠️ Be aware that ```/app``` folder created by ```mattrayner/lamp``` is not the ```/app``` folder of DearScholar.
+
 ##### Notes
 * In production, ```dearscholar.php``` likely needs to be put in the ```var/www/html``` folder . Set ```var locationPhP``` in ```/app/www/js/dearscholar.js``` accordingly.
  
