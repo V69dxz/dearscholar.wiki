@@ -1,8 +1,8 @@
 ## Installation folder
 This folder contains files needed for setting up the local test environment as specified in the [installation instructions](https://github.com/pmkruyen/dearscholar/wiki/Installation).
 
-## App folder and Android26 folder
-Researchers and (potential) contributors who want to know what happens under DearScholar's hood, can also browse the ```\app folder``` (: Android >= 9.0 and iOS) and ```\Android26 folder``` (: Android 8.0 and 8.5). These versions slightly deviate because of platform specific settings. Help in integrating these versions is welcome. 
+## App folder
+Researchers and (potential) contributors who want to know what happens under DearScholar's hood, can also browse the ```\app folder```.
 
 ### config.xml
 This file is used by ```Cordova``` to compile the app correctly, and contains:
@@ -35,7 +35,7 @@ This folder contains the source code of the app.
 |_survey.html       (app page in which the icons and links to the mandatory survey modules are rendered)
 |_surveyadhoc.html  (app page in which the icons and links to the optional survey modules are rendered)
 ```
-Files and folders that are market with an * consist of third-party code, and should not be modified. The files containing the settings and functions to enable push notifications (```google-services.json``` and ```push.js```) are excluded from this public repository. A mock ```google-services.json``` is included in the ```\installation folder```.
+Files and folders that are market with an * consist of third-party code, and should not be modified. The files containing the settings and functions to enable push notifications (```google-services.json``` and ```push.js```) are excluded from this public repository. A mock ```google-services.json``` is included in the ```\app folder```.
 
 ### res-folder
 This folder contains the app's icons and splash screens needed for both Android and iOS.
