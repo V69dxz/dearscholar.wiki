@@ -119,4 +119,4 @@ Run the following commands in the ```/app folder```:
 4) With your Android device, scan the generated QR code to download and install DearScholar. 
 
 ##### iOS
-See the instructions above (_Test DearScholar on an emulated iOS device_), but be aware that before one can test DearScholar on a iOS device one needs to 1) pay fees to get an Apple Developer Account; and 2) master Apple's guides and obtain the required certificates and keys;
+See the instructions above (_Test DearScholar on an emulated iOS device_), but be aware that before one can test DearScholar on a iOS device one needs to 1) pay fees to get an Apple Developer Account; and 2) master Apple's guides and obtain the required certificates and keys.
