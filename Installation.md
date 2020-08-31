@@ -104,6 +104,8 @@ Run the following commands in the ```/app folder```:
 #### VII) Test DearScholar on a real device
 
 ##### Android
+0) Check you have followed all instructions described in Step V (_Test DearScholar on an emulated Android device_). 
+
 1) Run the following commands in the ```/app folder``` and store the generated ```.keystore``` file somewhere on your machine. 
 
 ```keytool -genkey -v -keystore release.keystore -alias dearscholar-keyalg RSA -keysize 2048 -validity 10000```
