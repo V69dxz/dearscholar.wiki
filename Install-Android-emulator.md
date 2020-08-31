@@ -5,7 +5,7 @@ To test DearScholar on an emulated Android device, you can use ```Android Studio
 1) ```sudo npm install -g cordova```
 
 ##### Notes
-* Check you have installed version ```9.0.0``` that ships with Android version ```8.0.0``` and iOS version ```5.0.1```, which are currently being used for DearScholar by running ```cordova -v```.
+* Check you have installed version ```10.0.0``` that ships with Android version ```9.0.0``` and iOS version ```6.1.0```, which are currently being used for DearScholar by running ```cordova -v```.
 
 #### II) Install  ```Android SDK``` and ```Android Command Line Tools```
 Thanks to [Kyru Cabading](https://medium.com/@kyrusri/how-to-install-android-sdk-for-flutter-without-android-studio-on-mac-ca7dfaf096ae).
