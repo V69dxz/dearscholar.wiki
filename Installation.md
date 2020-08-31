@@ -93,11 +93,7 @@ Enable the ```inspect``` option in your browser to render the app screen in 'nor
 #### VI) Test DearScholar on an emulated iOS device 
 Currently, I use ```Xcode``` to test DearScholar.
 
-1) Pay fees to get an Apple Developer Account;
-
-2) Master Apple's guides and obtain the required certificates and keys;
-
-3) Run the following commands in the ```/app folder```:
+Run the following commands in the ```/app folder```:
 
 ```cordova platform add ios```
 
@@ -123,4 +119,4 @@ Currently, I use ```Xcode``` to test DearScholar.
 4) With your Android device, scan the generated QR code to download and install DearScholar. 
 
 ##### iOS
-See the instructions above (_Test DearScholar on an emulated iOS device_).
+See the instructions above (_Test DearScholar on an emulated iOS device_), but be aware that before one can test DearScholar on a iOS device one needs to 1) pay fees to get an Apple Developer Account; and 2) master Apple's guides and obtain the required certificates and keys;
