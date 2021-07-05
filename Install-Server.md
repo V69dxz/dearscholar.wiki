@@ -10,7 +10,7 @@ Run the following commands in the project folder (assuming you have ```Docker```
 ### Manual installation
 
 #### I) Install ```Docker```
-See [Docker](https://www.docker.com/).
+See [Docker](https://www.docker.com/). Don't forget to start ```Docker``` before continuing.
 
 #### II) Install ```mattrayner/lamp```
 The nice thing about [Docker-LAMP](https://github.com/mattrayner/docker-lamp) is that is creates a persistent MySQL database folder (in ```/mysql```) and file folder (in ```/app```) at first run (i.e., you can start and stop the testing environment as many times as you like without losing data).
