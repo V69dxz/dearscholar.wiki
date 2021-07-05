@@ -1,7 +1,7 @@
 Dearscholar runs on an ```Apache webserver (version 2.4.29)``` with ```MySQL (5.7.30)```, ```PHP (version 7.4.6)```, and ```phpMyAdmin (version 5.0.2)``` as front panel for researchers. For testing, a local Docker container can be used. 
 
 ### Automatic installation
-Run the following commands in the project folder (assuming you have ```Docker``` installed and running on your machine): 
+Run the following commands in the project folder (assuming you have ```Docker``` installed and started on your machine): 
 
 `docker build -t dearscholar:dev -f Dockerfile .`
 
