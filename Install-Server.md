@@ -17,7 +17,7 @@ The nice thing about [Docker-LAMP](https://github.com/mattrayner/docker-lamp) is
 
 ```docker run -i -t -p "80:80" -p "3306:3306" -v ${PWD}/app:/app -v ${PWD}/mysql:/var/lib/mysql mattrayner/lamp:latest-1804```
 
-The ```mysql``` admin password is shown in the terminal.
+The ```mysql``` admin password is shown in the terminal, right after ```-p```, e.g., ```-p123testpass``` 
 
 ##### Notes
 * The official DearScholar has additional security measures implemented. These measures have yet to be included in this Docker image.
