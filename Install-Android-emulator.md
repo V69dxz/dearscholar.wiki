@@ -5,6 +5,7 @@ To test DearScholar on an emulated Android device, you can use ```Android Studio
 1) ```sudo npm install -g cordova```
 
 ##### Notes
+* Before you can install these tools on a Macbook, you need to install ```X-code```, ```brew```, and ```NPM```.
 * Check you have installed version ```10.0.0``` that ships with Android version ```9.0.0``` and iOS version ```6.1.0```, which are currently being used for DearScholar by running ```cordova -v```.
 
 #### II) Install  ```Android SDK``` and ```Android Command Line Tools```
