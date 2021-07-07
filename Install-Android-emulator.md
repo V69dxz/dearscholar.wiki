@@ -11,7 +11,7 @@ To test DearScholar on an emulated Android device, you can use ```Android Studio
 #### II) Install  ```Android SDK``` and ```Android Command Line Tools```
 Thanks to [Kyru Cabading](https://medium.com/@kyrusri/how-to-install-android-sdk-for-flutter-without-android-studio-on-mac-ca7dfaf096ae).
 
-1) ```brew cask install android-sdk```
+1) ```brew install --cask android-sdk```
 
 2) Open your bash_profile with ```open .bash_profile```, add the line ```export ANDROID_SDK_ROOT="/usr/local/share/android-sdk"```, and save these changes with ```source .bash_profile```
 
