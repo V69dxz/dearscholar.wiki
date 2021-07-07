@@ -13,7 +13,7 @@ Thanks to [Kyru Cabading](https://medium.com/@kyrusri/how-to-install-android-sdk
 
 1) ```brew install --cask android-sdk```
 
-2) Open your bash_profile with ```open .bash_profile```, add the line ```export ANDROID_SDK_ROOT="/usr/local/share/android-sdk"```, and save these changes with ```source .bash_profile```
+2) Open your bash_profile with ```open .bash_profile```, add the line ```export ANDROID_SDK_ROOT="/usr/local/share/android-sdk"```, and save these changes with ```source .bash_profile```. If the file bash_profile does not exist, create it by ```touch .bash_profile``
 
 3) ```touch ~/.android/repositories.cfg``` to create ```repositories.cfg```
 
