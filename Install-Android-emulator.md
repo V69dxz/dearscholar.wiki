@@ -8,7 +8,18 @@ To test DearScholar on an emulated Android device, you can use ```Android Studio
 * Before you can install these tools on a Macbook, you need to install ```X-code```, ```brew```, and ```NPM```.
 * Check you have installed version ```10.0.0``` that ships with Android version ```9.0.0``` and iOS version ```6.1.0```, which are currently being used for DearScholar by running ```cordova -v```.
 
-#### II) Install  ```Android SDK``` and ```Android Command Line Tools```
+#### II) Install ```java8```
+Thanks to [Mkyong](https://mkyong.com/java/how-to-install-java-on-mac-osx/).
+
+1) ```brew install openjdk@8```
+
+2) ```sudo ln -sfn /usr/local/opt/openjdk@8/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk-8.jdk```
+
+3) ```echo 'export PATH="/usr/local/opt/openjdk@8/bin:$PATH"' >> ~/.zshrc```
+
+4) ```source ~/.zshrc```
+
+#### III) Install  ```Android SDK``` and ```Android Command Line Tools```
 Thanks to [Kyru Cabading](https://medium.com/@kyrusri/how-to-install-android-sdk-for-flutter-without-android-studio-on-mac-ca7dfaf096ae).
 
 1) ```brew install --cask android-sdk```
@@ -21,7 +32,7 @@ Thanks to [Kyru Cabading](https://medium.com/@kyrusri/how-to-install-android-sdk
 
 5) ```sdkmanager "platform-tools" "platforms;android-29" "build-tools;29.0.2"```
 
-#### III) Install  ```Gradle```
+#### IV) Install  ```Gradle```
 1) On iOS: ```brew install gradle```
 
 2) On Linux ```sdk install gradle 6.5.1```
