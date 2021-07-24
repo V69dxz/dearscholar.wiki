@@ -76,6 +76,7 @@ A table with the following columns:
 
 *Notes*
 * A limited number of [icon images](https://github.com/pmkruyen/dearscholar/tree/master/App/www/img) are currently available. These icons are provided by [Icons8](https://icons8.com/), collection Cute Outline, Business. Icons are reduced to 70% of their original size.
+* When there are optional modules set, a link to 'Optional modules' is added to the menu.
 
 ### 6) pageStructure table
 A table with the following columns, each row represents a separate survey page in one of the modules:
