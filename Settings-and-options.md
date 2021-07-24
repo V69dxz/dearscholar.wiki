@@ -54,7 +54,9 @@ A table with the following columns and only a single row:
 | Column name | Content | Options |
 |:---------|:---------|:---------|
 |consent | Content for the informed consent form||
-|manual | Content for the manual included in the app ||
+|manual | Content for the manual included in the app||
+|contactname | Name of the contact person (e.g., researcher) to be shown in the app (e.g., warning messages)||
+|contactemail | Name of the contact person (e.g., researcher) to be shown in the settings page of the app||
 
 *Notes*
 * Html markup language can be used, for example, to include headings, paragraphs, and bold fonts (i.e., in the informed consent form or manual). 
