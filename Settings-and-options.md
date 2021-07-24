@@ -109,6 +109,7 @@ A table with the following columns, each row represents a separate survey questi
 |question | Question text|  |
 |categories | For *MC*, A JSON-string containing values and labels for all answer categories |{"TD":"Totally disagree", "DI":"Disagree", "NE":"Neutral","AG":"Agree","TA":"Totally agree"}  |
 |footer | Optional question footer text |  |
+|mandatory | Optional argument ("MAN") to activate the 'mandatory' validation (i.e., respondents can only continue to the next page when this question has been answered), works only for *OQ* and *MC* questions |MAN = mandatory|
 
 *Notes*
 * Html markup language can be used, for example, to include headings, paragraphs, and bold fonts (i.e., in the question text). 
