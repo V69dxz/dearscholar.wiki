@@ -6,4 +6,5 @@
 * [Settings and options](https://github.com/pmkruyen/dearscholar/wiki/Settings-and-options)
 * [Testing](https://github.com/pmkruyen/dearscholar/wiki/testing)
 * [Files and code](https://github.com/pmkruyen/dearscholar/wiki/Files-and-code)
+* [Data analysis](https://github.com/pmkruyen/dearscholar/wiki/Data-analysis)
    
